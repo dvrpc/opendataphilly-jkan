@@ -30,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/njtransit_transitstops/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/5c41a54f5a4a444e86266f464371be05/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/5c41a54f5a4a444e86266f464371be05/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/njtransit-bus-stops-april-2024
 schema: philadelphia
 source: New Jersey Transit (NJT)
 tags: []

@@ -18,12 +18,8 @@ notes: 'As a part of DVRPC’s long-range planning activities, the Commission is
   Establishments Time Series (NETS) employment data as the base. A forthcoming Analytical
   Data Report will document the forecasting process and methodologies.
 
-  While the forecast is not adopted at the transportation analysis zone (TAZ) level,
-  it is allocated to these zones for use in DVRPC’s travel demand model and conforms
-  to municipal/district level adopted totals. This data provides TAZ-level population
-  and employment. Other travel model attributes are available upon request. Note:
-  while 2019 land use model results are provided, the forecast was only adopted for
-  2015, 2020, 2025, 2030, 2035, 2040, 2045, and 2050.'
+
+  While the forecast is not adopted at the...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -36,12 +32,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/demographics/forecast_2015to2050_taz/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/7d3e3ec3eaf44dc081c454f3a5fb99a5/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/7d3e3ec3eaf44dc081c454f3a5fb99a5/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-2050-population-employment-forecasts-zonal-data-taz-boundaries-version-1
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

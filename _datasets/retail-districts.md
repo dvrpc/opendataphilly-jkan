@@ -52,6 +52,10 @@ resources:
   format: CSV
   name: Origin-Destation Visits
   url: https://catalog.dvrpc.org/dataset/cd565be8-a9f1-4d55-a68b-0d814416d834/resource/917333ab-987f-4ef7-8e73-56dccd3f7bcf/download/output.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/retail-districts
 schema: philadelphia
 source: Berks County
 tags: []

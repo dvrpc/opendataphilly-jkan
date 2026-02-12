@@ -17,7 +17,7 @@ notes: 'State boundaries for Pennsylvania, New Jersey, Delaware, Maryland, New Y
   more accurate than ESRI''s, and DE overrode PA & MD, since the "arc" of northernmost
   DE was a bit more accurate than PennDOT''s or our original county boundaries. Boundaries
   in the DVRPC region have been adjusted to align with parcel data (where appropriate).
-  This file is the result of a dissolve performed on the county boundary file.'
+  This file is the result of a...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -30,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/boundaries/stateboundaries/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/cd4de0cfa7b74488a8dd03493e86b464/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/cd4de0cfa7b74488a8dd03493e86b464/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/state-boundaries-for-nj-pa-de-and-md
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

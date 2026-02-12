@@ -22,12 +22,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/planning/dvrpc_landuse_2015/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/e207c88797a14c5d9350d083b9c823e4/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/e207c88797a14c5d9350d083b9c823e4/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/land-use-2015
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVPRC)
 tags: []

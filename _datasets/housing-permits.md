@@ -47,6 +47,10 @@ resources:
   format: CSV
   name: Permitted Units in Core Cities or Developed Communities by Region
   url: https://catalog.dvrpc.org/dataset/94fbc491-393f-4a5d-86b7-0b9591e93584/resource/8eddfa4e-ab77-49be-a4db-e93527241d5a/download/housing_permits.permits_core_and_developed_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/housing-permits
 schema: philadelphia
 source: United States Census Bureau
 tags: []

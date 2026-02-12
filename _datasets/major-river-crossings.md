@@ -12,17 +12,17 @@ maintainer_phone: null
 modified: null
 notes: 'Includes highway and rail river crossing inventory for the DVRPC region.
 
+
   The DVRPC Highway River Crossing data layer was developed to identify key bridges
   in the region that span major rivers and can be considered crucial to interstate
   commerce. These bridge were mapped as point features identifying the center point
   location of the facility. Additional inputs were on the facilities was based on
   Department of Transportation, Turnpike Commission and Bridge Commission data.
 
+
   The DVRPC Railroad River Crossing data layer was developed to identify key bridges
   in the region that span major rivers and can be considered crucial to interstate
-  commerce. These bridge were mapped as point features identifying the center point
-  location of the facility. Additional inputs were on the facilities was based on
-  Department of Transportation and rail carrier data.'
+  commerce. These bridge were mapped as point features...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -35,12 +35,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/river_crossings/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/41f22de190ba4737ba52fd646d3caa13/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/41f22de190ba4737ba52fd646d3caa13/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/major-river-crossings
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

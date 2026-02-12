@@ -11,10 +11,10 @@ maintainer_email: ischwarzenberg@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: R/P1Y
-notes: 'GDP is an economy’s value of the goods and services minus the value of goods
+notes: GDP is an economy’s value of the goods and services minus the value of goods
   and services used to produce them. GDP is also known as “value added.” The U.S.
   Bureau of Economic Analysis (BEA) made county-level GDP estimates available in recent
-  years, which can be used to calculate the region’s GDP. '
+  years, which can be used to calculate the region’s GDP.
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -45,6 +45,10 @@ resources:
   format: CSV
   name: GDP Totals by Region
   url: https://catalog.dvrpc.org/dataset/2c37ac40-9684-46c9-850e-8745d7baf455/resource/98a576bc-e787-4466-ba00-4aa7281718bb/download/gross_domestic_product.gdp_totals_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/gross-domestic-product
 schema: philadelphia
 source: United States Bureau of Economic Analysis (BEA)
 tags: []

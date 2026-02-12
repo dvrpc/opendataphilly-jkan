@@ -11,27 +11,15 @@ maintainer_email: ischwarzenberg@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: null
-notes: "DVRPC has tracked regional land use changes and the preservation of land for\
-  \ decades. Since 1970, DVRPC has produced land use files derived from aerial photography\
-  \ in our nine-county region. Starting in 1990, these digital land use files have\
-  \ been produced every five years using Computer Assisted Mapping and Geographic\
-  \ Information Systems software. Methods and technology were updated for the 2000\
-  \ inventory and subsequent releases. Although reasonable comparisons can be drawn\
-  \ between DVRPC's land use files produced in 2005 or later, users should be cautious\
-  \ when comparing these later files to earlier land use data, particularly within\
-  \ specific developed land use categories and/or specific municipalities.\r\n\r\n\
-  DVRPC also maintains an inventory of protected public and private open space in\
-  \ the region. The inventory tracks all publicly owned open space, and preserved\
-  \ farmland and nonprofit-protected open space (both of which are typically still\
-  \ owned by private landowners). States, counties, municipalities, and nonprofits\
-  \ (such as land trusts and conservancies) may purchase a parcel of land outright\
-  \ for preservation or purchase the development rights to the parcel. Purchase of\
-  \ development rights is common for farmland, enabling the farmer landowner to continue\
-  \ working on the land. Outright purchase of the parcel (not just development rights\
-  \ but full ownership of the parcel) can be accomplished by both public and private\
-  \ entities. Funding sources for land conservation vary, but public entities typically\
-  \ use tax funds, while nonprofits may use a combination of public and private sources,\
-  \ including income and estate tax deductions."
+notes: DVRPC has tracked regional land use changes and the preservation of land for
+  decades. Since 1970, DVRPC has produced land use files derived from aerial photography
+  in our nine-county region. Starting in 1990, these digital land use files have been
+  produced every five years using Computer Assisted Mapping and Geographic Information
+  Systems software. Methods and technology were updated for the 2000 inventory and
+  subsequent releases. Although reasonable comparisons can be drawn between DVRPC's
+  land use files produced in 2005 or later, users should be cautious when comparing
+  these later files to earlier land use data, particularly within specific developed
+  land use categories and/or specific...
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -82,6 +70,10 @@ resources:
   format: CSV
   name: Acres of Protected Open Space by Owner by Region
   url: https://catalog.dvrpc.org/dataset/a855d25b-4ee0-49c8-8854-91d3bee4313e/resource/ddde4829-24b4-4acd-ace3-431548cb0bfa/download/land_consumption.protected_open_space_acres_by_owner_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/land-consumption
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

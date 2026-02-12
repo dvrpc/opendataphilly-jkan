@@ -30,6 +30,10 @@ resources:
   format: CSV
   name: Crash Fatalities by MCD for 2008-2020
   url: https://catalog.dvrpc.org/dataset/916c9fc4-c0c9-4d70-98f6-bd7f76e594b1/resource/c8c4b98f-cef1-4c11-ad44-80bcdde02542/download/crash-fatalities-by-mcd-for-2008-2020.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/crash-summary-and-fatal-counts
 schema: philadelphia
 source: '{"New Jersey Department of Transportation (NJDOT)","Pennsylvania Department
   of Transportation (PennDOT)"}'

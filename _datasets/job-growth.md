@@ -10,7 +10,7 @@ maintainer_email: ischwarzenberg@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: R/P1Y
-notes: 'The U.S. Bureau of Economic Analysis’ Total Full-Time and Part-Time Employment
+notes: The U.S. Bureau of Economic Analysis’ Total Full-Time and Part-Time Employment
   data provides one of the most comprehensive, publicly available accountings of average
   annual employment. Beyond full- and part-time employment types, it includes farm
   employment and other sectors that aren’t always included in other sources, such
@@ -18,9 +18,7 @@ notes: 'The U.S. Bureau of Economic Analysis’ Total Full-Time and Part-Time Em
   in this category). It also includes and distinguishes both Wage and Salary employees
   from Proprietors who own their own unincorporated businesses and handle taxation
   chiefly as personal income. Proprietors tend to be single-person or small businesses
-  and can include construction or repair workers, babysitters, ride-share drivers,
-  artists, local grocers, housekeepers, various freelancers and consultants, and some
-  attorneys and doctors. '
+  and can include construction or...
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -51,6 +49,10 @@ resources:
   format: CSV
   name: Employment Totals by Region
   url: https://catalog.dvrpc.org/dataset/31763ebb-924b-4963-80d7-6c8cee254739/resource/098d2706-60f8-4f53-b79f-76e3b4d4255c/download/job_growth.emp_totals_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/job-growth
 schema: philadelphia
 source: United States Bureau of Economic Analysis (BEA)
 tags: []

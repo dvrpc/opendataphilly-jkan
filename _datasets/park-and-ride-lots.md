@@ -23,12 +23,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/park_ride_lots/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/db4a8fe40d874f6e8669d5b315191c4d/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/db4a8fe40d874f6e8669d5b315191c4d/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/park-and-ride-lots
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

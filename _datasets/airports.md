@@ -25,12 +25,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/airports/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/5c3b911537b0410c9e62ced4d4c8454f/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/5c3b911537b0410c9e62ced4d4c8454f/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/airports
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

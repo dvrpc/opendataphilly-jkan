@@ -23,12 +23,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/lts_trails_bikefacintersect/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/9d1734371ba74e849b39536a9d69be2c/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/9d1734371ba74e849b39536a9d69be2c/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-level-of-traffic-stress-lts-bicycle-facility-intersections
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

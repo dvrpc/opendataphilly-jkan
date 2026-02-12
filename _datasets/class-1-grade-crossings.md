@@ -26,12 +26,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/pff_grade_xings/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/08b0adcae5f64f8ba3e3b87f1e5a96ec/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/08b0adcae5f64f8ba3e3b87f1e5a96ec/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/class-1-grade-crossings
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

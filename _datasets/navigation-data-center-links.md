@@ -24,12 +24,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/river_ndc_links/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/272b9a0f85404b75b16d03cbc2f9be7b/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/272b9a0f85404b75b16d03cbc2f9be7b/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/navigation-data-center-links
 schema: philadelphia
 source: United States Army Corps of Engineers (USACE)
 tags: []

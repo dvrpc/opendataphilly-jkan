@@ -29,12 +29,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/cmp2023_emergingcorridors/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/a91ae7985309455980f3bac08ed03d74/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/a91ae7985309455980f3bac08ed03d74/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/2023-cmp-emerging-corridor-areas
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

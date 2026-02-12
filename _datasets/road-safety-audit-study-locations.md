@@ -23,12 +23,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/roadsafetyaudit/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/37d6792f6a5640a58d0bb38c4a6e4a9f/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/37d6792f6a5640a58d0bb38c4a6e4a9f/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/road-safety-audit-study-locations
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

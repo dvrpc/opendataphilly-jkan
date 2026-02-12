@@ -12,9 +12,9 @@ maintainer_email: mbrahms@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: R/P1Y
-notes: "This dataset is an inventory of total light-duty, battery electric, and plug-in\
-  \ electric hybrid vehicles registered in the DVRPC 9-county region. This summary\
-  \ data was processed from PennDOT and NJ DEP vehicle registration databases. \r\n"
+notes: This dataset is an inventory of total light-duty, battery electric, and plug-in
+  electric hybrid vehicles registered in the DVRPC 9-county region. This summary data
+  was processed from PennDOT and NJ DEP vehicle registration databases.
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: This table is an inventory of total light-duty, battery-electric, and
@@ -48,6 +48,10 @@ resources:
   format: CSV
   name: Electric Vehicle Counts by Census Block Group
   url: https://catalog.dvrpc.org/dataset/3a93f135-aec8-400d-9ac6-522bc31d3621/resource/9dd464b1-4d69-4832-83bd-f31f096c8c08/download/dvrpc_lightduty_ev_report_block_group_202402141036.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/electric-vehicle-inventory
 schema: philadelphia
 source: '{"New Jersey Department of Environmental Protection (NJDEP)","Pennsylvania
   Department of Transportation (PennDOT)"}'

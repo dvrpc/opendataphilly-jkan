@@ -28,12 +28,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/truck_parking/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/583534a42d794cceb216f4a3d00c564d/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/583534a42d794cceb216f4a3d00c564d/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/truck-parking
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

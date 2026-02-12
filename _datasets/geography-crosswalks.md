@@ -39,6 +39,10 @@ resources:
   format: CSV
   name: Philadelphia Police District to Census Block Group Crosswalk
   url: https://catalog.dvrpc.org/dataset/3735dd31-626b-48ed-b948-dba51747f3dc/resource/5c5bfb19-40c0-407c-a5ac-3e9d7423577e/download/ppd_bg_cross.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/geography-crosswalks
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

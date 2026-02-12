@@ -17,10 +17,7 @@ notes: The U.S. Census Bureau releases annual estimates of population by countie
   get updated, but the July 1 estimate for that same year can adjust with each PEP
   release. The U.S. Census Bureau produces these estimates based on administrative
   records. At the municipal level, the PEP reports only population totals. At the
-  county level, PEP data gives estimates for age, sex, race, and ethnicity. PEP releases
-  come out in the spring following the latest estimate year. The demographic estimates
-  of the PEP are used as control totals for the American Community Survey results
-  released later that year.
+  county level, PEP data gives estimates for age, sex, race,...
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -75,6 +72,10 @@ resources:
   format: CSV
   name: Population by Race by Region
   url: https://catalog.dvrpc.org/dataset/f9e9ed2a-d635-4f76-9bb8-844c70581f5b/resource/7043f56d-1519-434d-a0d3-ade0df55a27d/download/population_growth.population_by_race_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/population-growth
 schema: philadelphia
 source: United States Census Bureau
 tags: []

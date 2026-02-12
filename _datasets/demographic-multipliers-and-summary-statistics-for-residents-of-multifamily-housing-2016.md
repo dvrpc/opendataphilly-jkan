@@ -35,6 +35,10 @@ resources:
   name: Methodology for Demographic Multipliers and Summary Statistics for Residents
     of Multifamily Housing
   url: https://catalog.dvrpc.org/dataset/91104961-4a14-4b60-bda9-1a4e64b82d3a/resource/a51cb91c-df62-41a2-981a-60291763bace/download/dvrpc-demographic-multiplier-methodology-memo.pdf
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/demographic-multipliers-and-summary-statistics-for-residents-of-multifamily-housing-2016
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

@@ -26,12 +26,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/environment/pm25_maintenance_areas/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/977bffacc4234722b35b7d7710372d1c/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/977bffacc4234722b35b7d7710372d1c/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/pm-2-5-maintenance-areas
 schema: philadelphia
 source: United States Environmental Protection Agency (EPA)
 tags: []

@@ -15,9 +15,9 @@ notes: "The American Community Survey (ACS) reports household income by the aver
   \ to greatest income. The first quintile is bottom 20% of households by income,\
   \ the second quintile contains households between 20% and 40% of income (the next\
   \ 20%), and so on. The fifth quintile is the top 20% of households by income. Within\
-  \ this group, and also reported in the ACS, is the top 5% of households. \r\n\r\n\
-  Gaps in household median income by the racial and ethnic group of the householder\
-  \ are also summarized.\r\n\r\nMedian earnings by sex are summarized, along with\
+  \ this group, and also reported in the ACS, is the top 5% of households. \r\n\n\r\
+  \n\nGaps in household median income by the racial and ethnic group of the householder\
+  \ are also summarized.\r\n\n\r\n\nMedian earnings by sex are summarized, along with\
   \ the difference, or gap, between male and female."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
@@ -45,6 +45,10 @@ resources:
   format: CSV
   name: Median Earnings by Sex by Region
   url: https://catalog.dvrpc.org/dataset/512b643e-175d-448c-a98e-050be9d68ce8/resource/2d192ac2-3df5-4f19-a643-a146f1ed40d2/download/income.sex_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/income
 schema: philadelphia
 source: United States Census Bureau
 tags: []

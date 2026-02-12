@@ -24,12 +24,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/nhs_routes/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/f8bdde99b6954fc0b6086c74406e2bd4/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/f8bdde99b6954fc0b6086c74406e2bd4/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/nhs-routes
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

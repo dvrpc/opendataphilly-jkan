@@ -24,12 +24,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/maintained_channel/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/e0d9f6f7446c4591acd4eea4971e53f2/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/e0d9f6f7446c4591acd4eea4971e53f2/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/maintained-channel
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

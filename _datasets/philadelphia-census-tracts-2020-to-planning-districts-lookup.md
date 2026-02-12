@@ -23,6 +23,10 @@ resources:
   format: CSV
   name: Philadelphia Census Tracts (2020) to Planning Districts
   url: https://catalog.dvrpc.org/dataset/0aafed68-c78a-4056-a75c-9ea20dad69cb/resource/3d46492a-eadf-48ac-bac5-87fe48b8698c/download/phila_tract20_to_phila_cpa.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/philadelphia-census-tracts-2020-to-planning-districts-lookup
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

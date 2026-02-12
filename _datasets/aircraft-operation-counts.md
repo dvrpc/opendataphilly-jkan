@@ -17,13 +17,8 @@ notes: "The Delaware Valley Regional Planning Commission (DVRPC) has conducted a
   \ of airport improvements. While towered airports generally have access to this\
   \ information through air traffic controllers, the general aviation and reliever\
   \ airports that make up the majority of facilities in the region rely primarily\
-  \ on estimates for their traffic data.\r\n\r\nDVRPC’s cyclical aircraft operations\
-  \ counting program focuses on the counting of non-towered National Plan of Integrated\
-  \ Airport Systems (NPIAS) airports and is made possible by funding through the Federal\
-  \ Aviation Administration (FAA). The regional NPIAS airports are counted in a three-year\
-  \ program. The resulting aviation operations data created from these annual counting\
-  \ cycles provides facility-level details on based aircraft; estimated average daily,\
-  \ seasonal, and annual fixed-wing operations; and helicopter activity estimates. "
+  \ on estimates for their traffic data.\r\n\n\r\n\nDVRPC’s cyclical aircraft operations\
+  \ counting program focuses on the counting of non-towered..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: This table shows the published annual aircraft operations from 1998
@@ -45,6 +40,10 @@ resources:
   format: HTML
   name: Aircraft Count Reports
   url: https://www.dvrpc.org/aviation/aircrafttrafficcounts
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/aircraft-operation-counts
 schema: philadelphia
 source: '{"Delaware Valley Regional Planning Commission (DVRPC)"}'
 tags: []

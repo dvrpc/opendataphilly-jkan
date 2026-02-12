@@ -18,7 +18,7 @@ notes: As part of the American Community Survey (ACS), the U.S. Census Bureau co
   credential; some college credit, but less than one year of college; one or more
   years of college credit, no degree; associate's degree; bachelor's degree; master's
   degree, professional degree beyond bachelor's degree; and doctorate degree. Data
-  from the 2000 Decennial Census is also summarized.
+  from the 2000 Decennial Census is...
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -53,6 +53,10 @@ resources:
   format: CSV
   name: High School Completion by Region
   url: https://catalog.dvrpc.org/dataset/4ca3001b-f03d-40d9-ad0f-56f2f09006fd/resource/73f9183c-be9c-4f90-b3ab-0ad2af0fae16/download/educational_attainment.high_school_completion_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/educational-attainment
 schema: philadelphia
 source: United States Census Bureau
 tags: []

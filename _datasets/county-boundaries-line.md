@@ -17,8 +17,7 @@ notes: 'County boundaries (linear features) for Pennsylvania, New Jersey, Delawa
   than ESRI''s, and DE overrode PA & MD, since the "arc" of northernmost DE was a
   bit more accurate than PennDOT''s or our original county boundaries. County boundaries
   in the DVRPC region have been adjusted to align with parcel data (where appropriate).
-  NOTE: Use the following definition query if only need one county in DVRPC Region
-  "Co_Name" LIKE ''%Bucks%'''
+  NOTE: Use the following definition query if...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -31,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/boundaries/countyboundaries_line/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/560817821082498492a470cc4a10eef1/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/560817821082498492a470cc4a10eef1/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/county-boundaries-line
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

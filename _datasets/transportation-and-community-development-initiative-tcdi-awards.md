@@ -9,14 +9,15 @@ maintainer_email: gis@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: null
-notes: "The \nTransportation and Community Development Initiative (TCDI)\n is a grant\
-  \ opportunity that supports smart growth initiatives that implement the Connections\
-  \ 2045 Plan for Greater Philadelphia. TCDI focuses on linking land use and transportation\
-  \ planning by:\n- \nImproving the overall character and quality of life\n- \nEnhancing\
-  \ the existing transportation infrastructure capacity\n- \nPromoting and encouraging\
-  \ the use of transit, bike, and pedestrian transportation modes\n- \nBuilding capacity\
-  \ in our older suburbs and neighborhoods\n- \nReinforcing and implementing improvements\
-  \ in designated Centers\n- \nProtecting our environment"
+notes: "The \n\nTransportation and Community Development Initiative (TCDI)\n\n is\
+  \ a grant opportunity that supports smart growth initiatives that implement the\
+  \ Connections 2045 Plan for Greater Philadelphia. TCDI focuses on linking land use\
+  \ and transportation planning by:\n\n- \n\nImproving the overall character and quality\
+  \ of life\n\n- \n\nEnhancing the existing transportation infrastructure capacity\n\
+  \n- \n\nPromoting and encouraging the use of transit, bike, and pedestrian transportation\
+  \ modes\n\n- \n\nBuilding capacity in our older suburbs and neighborhoods\n\n- \n\
+  \nReinforcing and implementing improvements in designated Centers\n\n- \n\nProtecting\
+  \ our environment"
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -29,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/planning/tcdi_awards/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/3c4d1f015a6d4b8a89069761d4a6eab8/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/3c4d1f015a6d4b8a89069761d4a6eab8/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/transportation-and-community-development-initiative-tcdi-awards
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

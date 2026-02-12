@@ -13,21 +13,30 @@ modified: null
 notes: 'This table represents vehicle class counts and can be joined to our Traffic
   Count Locations data using RECORDNUM as the common identifier.
 
+
   RECORDNUM - record identifier
+
 
   AADTT - Average Annual Daily Truck Traffic
 
+
   BUS_PERCENT - Percent buses (Class 4)
+
 
   SU_TRUCK_PERCENT - Percent single-unit trucks (Classes 5-7)
 
+
   MU_TRUCK_PERCENT - Percent multi-unit trucks (Classes 8+)
+
 
   TRUCK_PERCENT - Total truck percent (Classes 5+)
 
+
   For more information, contact our Office of Travel Monitoring:
 
+
   Joshua Rocks, Manager
+
 
   Phone: 215.238.2854 | Email: jrocks@dvrpc.org'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
@@ -42,12 +51,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/classcounts/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/e0e2c1d9ac0a4db3a9477b2c29e09344/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/e0e2c1d9ac0a4db3a9477b2c29e09344/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/vehicle-class-counts
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

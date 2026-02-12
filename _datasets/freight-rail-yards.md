@@ -25,12 +25,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/rail_yards/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/8754527d9d1e44d98a00c136e5d1f381/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/8754527d9d1e44d98a00c136e5d1f381/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/freight-rail-yards
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

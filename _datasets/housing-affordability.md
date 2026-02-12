@@ -14,12 +14,11 @@ notes: "A commonly accepted threshold for affordable housing costs at the househ
   \ level  is 30% of a household's income. Accordingly, a household is considered\
   \ cost burdened if it pays more than 30% of its income on housing. Households paying\
   \ more than 50% are considered severely cost burdened. These thresholds apply to\
-  \ both homeowners and renters. \r\n\r\nThe Housing Affordability indicator only\
+  \ both homeowners and renters. \r\n\n\r\n\nThe Housing Affordability indicator only\
   \ measures cost burden among the region's households, and not the supply of affordable\
   \ housing. The directionality of cost burden trends can be impacted by changes in\
   \ both income and housing supply. If lower income households are priced out of a\
-  \ county or the region, it would create a downward trend in cost burden, but would\
-  \ not reflect a positive trend for an inclusive housing market."
+  \ county or the region, it would create a downward trend in cost..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -66,6 +65,10 @@ resources:
   format: CSV
   name: Home Price to Median Household Income Ratio by County
   url: https://catalog.dvrpc.org/dataset/a66b0935-9bce-4b85-b65f-76ade43e4188/resource/116dc739-c380-434e-9fd2-57e2035a2f91/download/housing_affordability.home_price_to_med_hh_inc_ratio_by_county.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/housing-affordability
 schema: philadelphia
 source: United States Census Bureau
 tags: []

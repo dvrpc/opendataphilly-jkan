@@ -17,13 +17,9 @@ notes: 'This resource is a member of a series. The TIGER/Line shapefiles and rel
   is designed to stand alone as an independent data set, or they can be combined to
   cover the entire nation.
 
+
   After each decennial census, the Census Bureau delineates urban areas that represent
-  densely developed territory, encompassing residential, commercial, and other nonresidential
-  urban land uses. In general, this territory consists of areas of high population
-  density and urban land use resulting in a representation of the urban footprint.
-  There are 2,646 Urban Areas (UAs) in this data release with either a minimum population
-  of 5,000 or a housing unit count of 2,000 units. Each urban area is identified by
-  a 5-character numeric census code that may contain leading zeroes.'
+  densely developed territory, encompassing residential, commercial, and other...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -36,12 +32,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/demographics/census_urbanareas_2020/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/a6a1967327cc4e4fa8e719a90d6f7aa2/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/a6a1967327cc4e4fa8e719a90d6f7aa2/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/urban-areas-2020-tiger
 schema: philadelphia
 source: United States Census Bureau
 tags: []

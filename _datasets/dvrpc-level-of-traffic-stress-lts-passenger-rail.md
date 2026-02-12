@@ -23,12 +23,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/lts_transit_passengerrail/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/6723142901624012aec8eb54908ccef3/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/6723142901624012aec8eb54908ccef3/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-level-of-traffic-stress-lts-passenger-rail
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

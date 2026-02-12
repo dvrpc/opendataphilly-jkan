@@ -35,6 +35,10 @@ resources:
   format: CSV
   name: Mortgage Lending Totals and Rates by Region
   url: https://catalog.dvrpc.org/dataset/1874a7ac-fb38-4c99-89c8-6cb291693345/resource/f9f79b19-3458-42c5-bb55-efe708bedaf5/download/mortgage_lending.totals_and_rates_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/mortgage-lending
 schema: philadelphia
 source: Consumer Financial Protection Bureau (CFPB)
 tags: []

@@ -26,12 +26,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/environment/ozone_nonattainment_area/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/8c9e33fa4ad44a19a15112ccb78336af/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/8c9e33fa4ad44a19a15112ccb78336af/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/ozone-nonattainment-area
 schema: philadelphia
 source: United States Environmental Protection Agency (EPA)
 tags: []

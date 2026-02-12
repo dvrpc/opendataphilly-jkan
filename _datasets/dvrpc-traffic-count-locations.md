@@ -15,7 +15,9 @@ notes: 'DVRPC is counting a region in motion. As leaders in travel monitoring, w
   counts are used to develop policies, regulations, and design decisions about transportation
   infrastructure throughout the region.
 
+
   Vehicle class counts can be joined to this dataset using RECORDNUM
+
 
    For more information, contact our Office of Travel Monitoring:   Joshua Rocks, Manager   Phone: 215.238.2854 | Email: jrocks@dvrpc.org'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
@@ -30,12 +32,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/trafficcounts/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/58664e4315f4467da9be57e39078869a/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/58664e4315f4467da9be57e39078869a/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-traffic-count-locations
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

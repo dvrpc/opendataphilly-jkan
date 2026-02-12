@@ -14,21 +14,11 @@ notes: "This dataset contains tabular data at county, municipal/planning distric
   \ and zonal levels for the Adopted 2050 v1.0 Population & Employment Forecasts.\
   \ DVRPC uses 2050 v1.0 to as the forecast vintage nomenclature, as it is the first\
   \ forecast to use 2050 as a horizon year. Analytical Data Report (ADR 21014) documents\
-  \ the forecasting process and methodologies. \r\n\r\nAs a part of DVRPC’s long-range\
+  \ the forecasting process and methodologies. \r\n\n\r\n\nAs a part of DVRPC’s long-range\
   \ planning activities, the Commission is required to maintain forecasts with at\
   \ least a 20-year horizon, or to the horizon year of the long-range plan. Allocation\
   \ of growth is forecasted using a land use model, UrbanSim, and working closely\
-  \ with member county planning staffs. DVRPC has prepared regional, county, and municipal-level\
-  \ population and employment forecasts in five-year increments through 2050, using\
-  \ 2015 Census population estimates and 2015 National Establishments Time Series\
-  \ (NETS) employment data as the base. \r\n\r\nNote: while 2019 land use model results\
-  \ are provided, the forecast was only adopted for 2015, 2020, 2025, 2030, 2035,\
-  \ 2040, 2045, and 2050.\r\n\r\nWhile the forecast is not adopted at the transportation\
-  \ analysis zone (TAZ) level, nor for intervening years between those ending in \"\
-  0\" or \"5\", it is allocated to these zones for use in DVRPC’s travel demand model\
-  \ in our UrbanSim land use model. TAZ data conforms to municipal/district level\
-  \ adopted totals for population and employment. It also generates a number of other\
-  \ attributes required for the travel demand model."
+  \ with member county planning staffs. DVRPC has prepared..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: County summary table of adopted 2050.1 population forecast
@@ -250,6 +240,10 @@ resources:
   format: CSV
   name: 2050 Zonal Data for TIM2 Travel Demand Model
   url: https://catalog.dvrpc.org/dataset/8f75dffc-69d0-4e20-899b-271cf4ff9095/resource/dec33dd6-4927-4ece-a365-986cbcee183a/download/urbansimresultsforvisum_run545_2050.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/adopted-2050-v1-0-population-employment-forecasts
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

@@ -11,33 +11,48 @@ maintainer_phone: null
 modified: null
 notes: 'GREENSPACE NETWORK
 
+
   The Plan proposes linking and expanding
+
 
   the region’s existing protected natural
 
+
   areas into a Greenspace Network, where
+
 
   parks, forests, meadows, stream corridors,
 
+
   and
+
 
   floodplains are joined together in an
 
+
   interconnected system. The Greenspace
+
 
   Network is based on the twin principles
 
+
   of protecting core natural resource areas
+
 
   and linking them with greenways to create
 
+
   a connected system of naturally vegetated
+
 
   open space spanning urban, suburban, and
 
+
   rural areas.
 
+
   For more information, see Chaper 4 of Connections 2040 document
+
 
   **PLEASE NOTE: GEOGRAPHY IS FOR ILLUSTRATIVE PURPOSES ONLY AND IS DESIGNED TO BE
   USED AT THE DVRPC REGIONAL SCALE ONLY**'
@@ -53,12 +68,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/planning/lrp_2050_greenspacenetwork/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/98678109ebd34f93970d3721dbd9ff7f/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/98678109ebd34f93970d3721dbd9ff7f/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-greenspace-network
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

@@ -38,6 +38,10 @@ resources:
   format: PDF
   name: Readme
   url: https://catalog.dvrpc.org/dataset/ecb6bb67-e8e9-4332-95b7-23655dbf1f74/resource/f84e5d09-dae5-410a-be2e-48c184000179/download/readme_082616.pdf
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/household-travel-survey
 schema: philadelphia
 source: '{"Delaware Valley Regional Planning Commission (DVRPC)"}'
 tags: []

@@ -58,6 +58,10 @@ resources:
   format: CSV
   name: Non-Drove Alone Modes by Urban Area
   url: https://catalog.dvrpc.org/dataset/6143b3bb-7bbc-4b62-9bfd-a4f968f3b111/resource/bfcd33f2-a61c-44ac-8e9c-70cf481cd4cd/download/commute_mode.means_not_drove_alone_by_urban_area.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/commute-mode
 schema: philadelphia
 source: United States Census Bureau
 tags: []

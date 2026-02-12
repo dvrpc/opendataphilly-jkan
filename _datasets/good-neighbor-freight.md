@@ -25,12 +25,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/good_neighbor_pts/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/e1ca700e0ce44d15a97b8dbce66c4525/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/e1ca700e0ce44d15a97b8dbce66c4525/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/good-neighbor-freight
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

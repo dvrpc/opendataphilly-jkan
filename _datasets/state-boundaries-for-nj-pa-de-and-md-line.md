@@ -29,12 +29,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/boundaries/stateboundaries_line/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/d3c1674e22864ebc8bdddfd86bb8ef25/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/d3c1674e22864ebc8bdddfd86bb8ef25/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/state-boundaries-for-nj-pa-de-and-md-line
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

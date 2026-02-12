@@ -20,20 +20,7 @@ notes: "Daily vehicle miles traveled (VMT) is a distance- and volume-based measu
   \ These three value types can be selected in the dropdown in the first chart below.\
   \ Use the legend items to explore various geographies. The second chart below shows\
   \ per capita and total personal vehicles available to the region’s households from\
-  \ the American Community Survey. \r\n\r\nNormalizing VMT by a county or region's\
-  \ population, or household vehicles, is helpful for context, but does not have complete\
-  \ parity with what is measured in VMT estimates. People and vehicles come into the\
-  \ region from other places, just as people and vehicles leave the region to visit\
-  \ other places. VMT per capita compares all miles traveled on the region's roads\
-  \ to the region's population (for all ages) from the U.S. Census Bureau's latest\
-  \ population estimates. Vehicle counts for VMT are classified by vehicle types,\
-  \ but not by vehicle ownership. In 2017, statewide estimates for VMT by motorcycles,\
-  \ passenger cars, and two-axle single-unit trucks with four wheels made up 88% of\
-  \ Pennsylvania's VMT, and 95% of New Jersey's. These vehicle types are highly likely\
-  \ to be personal vehicles, owned by households, but a small percent could be fleet\
-  \ vehicles of companies or governments. The remaining VMT is made up of vehicle\
-  \ types like school and commercial buses and trucks with more than two axles so\
-  \ they are highly likely to be commercial vehicles. "
+  \ the American Community Survey. \r\n\n\r\n\nNormalizing VMT by a..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -52,6 +39,10 @@ resources:
   format: CSV
   name: Personal Vehicles by Region
   url: https://catalog.dvrpc.org/dataset/b3fc7ed6-7434-4e6b-a79f-314802266304/resource/345abde2-c3a5-4a0f-a7d8-f6ea89d76ede/download/miles_driven.vehicles_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/vehicle-miles-traveled
 schema: philadelphia
 source: '{"New Jersey Department of Transportation (NJDOT)","Pennsylvania Department
   of Transportation (PennDOT)","United States Census Bureau"}'

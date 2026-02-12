@@ -35,6 +35,10 @@ resources:
   format: CSV
   name: Labor Force Participation by Sex by Region
   url: https://catalog.dvrpc.org/dataset/1d1f7ae5-54c5-4145-81b0-56591d4dbfb6/resource/43077fb3-66d6-4f0f-b273-a6af7694c0ac/download/labor_force.sex_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/labor-force
 schema: philadelphia
 source: United States Census Bureau
 tags: []

@@ -28,12 +28,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/nhs_connectors/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/cb02d3fbc43b4bbb98f3f146c5f3f1cc/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/cb02d3fbc43b4bbb98f3f146c5f3f1cc/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/nhs-connectors
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

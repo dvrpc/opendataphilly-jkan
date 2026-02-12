@@ -18,19 +18,9 @@ notes: 'The Regional High Injury Network (RHIN) is the result of a data-driven p
   layer includes segments where 2 or more bicyclist and/or pedestrian crashes of any
   injury severity occurred, also within a half mile.
 
+
   The RHIN does not include previously developed high injury networks (e.g.: Philadelphia,
-  Trenton) but the Regional Vision Zero effort recognizes those existing networks.
-  The RHIN excludes limited-access roadways (e.g.: ramp-access highways) because road
-  design changes and investment strategies on such major facilities are beyond the
-  scope of this effort.
-
-  The RHIN is a planning tool designed for use in tandem with other data sets to inform
-  roadway safety investigations and for reference in plans and projects. We are publishing
-  the RHIN in advance of the Regional Vision Zero Safety Action Plan release to support
-  local safety planning. If you would like additional background on our methodology,
-  data sources, or other information, please reach out to RVZ@DVRPC.ORG.
-
-  For specifics about methodology please visit https://github.com/dvrpc/high-injury-network'
+  Trenton) but the Regional Vision Zero effort recognizes those...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -43,12 +33,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_pa_rhin/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/d60c609cf0e84cf88b52dbc6dcbce993/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/d60c609cf0e84cf88b52dbc6dcbce993/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-pennsylvania-regional-high-injury-network-rhin
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC), Pennsylvania Department
   of Transportation (PennDOT)

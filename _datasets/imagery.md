@@ -14,30 +14,10 @@ notes: "Aerial imagery is an essential tool for planning and analysis. It presen
   \ various years provides the user with a chronological record of land use patterns.\
   \ Aerials have been an important component of DVRPC's planning efforts for many\
   \ years. They are also a popular source of information for consultants, developers,\
-  \ engineers, realtors, and the general public.\r\n\r\nOrthoimagery consists of rectified\
-  \ or geometrically corrected aerial images that have been processed so that any\
-  \ distortions stemming from topographic relief and camera position are removed.\
-  \ This results in an accurate representation of the Earth's surface. Due to its\
-  \ uniform scale, distances between features can be measured on an orthoimage. Where\
-  \ these features touch the ground, they are shown in their true x and y map position.\r\
-  \n\r\n## Available for the years 2000 through 2020 in five-year increments\r\n\r\
-  \n* Covers the entire 3,833 square mile DVRPC 9-county region (Bucks, Chester, Delaware,\
-  \ Montgomery, and Philadelphia counties in Pennsylvania and Burlington, Camden,\
-  \ Gloucester, and Mercer counties in New Jersey)\r\n* The 2000 orthoimagery is grayscale\
-  \ with a 1.5 sq. ft. pixel resolution, a horizontal positional accuracy of +/-5',\
-  \ and a design scale of 1\" = 200'\r\n* The 2005 and 2010 orthoimagery is 3-band,\
-  \ natural color, with a 1 sq. ft. pixel resolution, a horizontal positional accuracy\
-  \ of +/-5', and a design scale of 1\" = 200'\r\n* The 2015 orthoimagery is 4-band\
-  \ (allows for display in either natural color or color infrared) with a 1 sq. ft.\
-  \ pixel resolution, a horizontal positional accuracy of +/-5', and a design scale\
-  \ of 1\" = 200'\r\n* The 2000, 2005, 2010 and 2015 orthoimagery tiles are referenced\
-  \ to their respective State Plane map coordinate system (either NJ State Plane NAD83\
-  \ or PA State Plane South Zone NAD83)\r\n* Each orthoimagery tile covers approximately\
-  \ 1.6 square miles of land area; Using Geographic Information System (GIS) software,\
-  \ individual tiles can be viewed together as a seamless mosaic of a larger area\r\
-  \n* The 2020 orthoimagery is 3-band, natural color with a 1 sq. ft. pixel resolution,\
-  \ a horizontal positional accuracy of +/-5', and a design scale of 1\" = 200'; Available\
-  \ as county mosaics in JPEG 2000 format referenced to UTM Zone 18N - NAD83 (2011)"
+  \ engineers, realtors, and the general public.\r\n\n\r\n\nOrthoimagery consists\
+  \ of rectified or geometrically corrected aerial images that have been processed\
+  \ so that any distortions stemming from topographic relief and camera position are\
+  \ removed. This results in an accurate representation of the Earth's..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: DVRPC's 2020 orthoimagery for the 9-county region can be downloaded
@@ -70,6 +50,10 @@ resources:
   format: HTML
   name: Aerial Imagery Index Viewer
   url: https://www.dvrpc.org/webmaps/TileIndex/
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/imagery
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

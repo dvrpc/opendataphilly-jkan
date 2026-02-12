@@ -9,32 +9,15 @@ maintainer_email: kkorejko@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: null
-notes: "This dataset contains data from the P.L. 94-171 2020 Census Redistricting\
-  \ Program. The 2020 Census Redistricting Data Program provides states the opportunity\
-  \ to delineate voting districts and to suggest census block boundaries for use in\
-  \ the 2020 Census redistricting data tabulations (Public Law 94-171 Redistricting\
-  \ Data File). In addition, the Redistricting Data Program will periodically collect\
-  \ state legislative and congressional district boundaries if they are changed by\
-  \ the states. The program is also responsible for the effective delivery of the\
-  \ 2020 Census P.L. 94-171 Redistricting Data statutorily required by one year from\
-  \ Census Day. The program ensures continued dialogue with the states in regard to\
-  \ 2020 Census planning, thereby allowing states ample time for their planning, response,\
-  \ and participation. The U.S. Census Bureau will deliver the Public Law 94-171 redistricting\
-  \ data to all states by Sept. 30, 2021. COVID-19-related delays and prioritizing\
-  \ the delivery of the apportionment results delayed the Census Bureau’s original\
-  \ plan to deliver the redistricting data to the states by April 1, 2021.\r\n\r\n\
-  Data in this dataset contains information on population, diversity, race, ethnicity,\
-  \ housing, household, vacancy rate for 2020 for various geographies (county, MCD,\
-  \ Philadelphia Planning Districts (referred to as county planning areas [CPAs] internally,\
-  \ Census designated places, tracts, block groups, and blocks)\r\n\r\nFor more information\
-  \ on the 2020 Census, visit https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html\r\
-  \n\r\n**PLEASE NOTE: 2020 Decennial Census data has had noise injected into it because\
-  \ of the Census's new Disclosure Avoidance System (DAS). This can mean that population\
-  \ counts and characteristics, especially when they are particularly small, may not\
-  \ exactly correspond to the data as collected. As such, caution should be exercised\
-  \ when examining areas with small counts. Ron Jarmin, acting director of the Census\
-  \ Bureau posted a discussion of the redistricting data, which outlines what to expect\
-  \ with the new DAS. For more details on accuracy you can read it here: https://www.census.gov/newsroom/blogs/director/2021/07/redistricting-data.html**"
+notes: This dataset contains data from the P.L. 94-171 2020 Census Redistricting Program.
+  The 2020 Census Redistricting Data Program provides states the opportunity to delineate
+  voting districts and to suggest census block boundaries for use in the 2020 Census
+  redistricting data tabulations (Public Law 94-171 Redistricting Data File). In addition,
+  the Redistricting Data Program will periodically collect state legislative and congressional
+  district boundaries if they are changed by the states. The program is also responsible
+  for the effective delivery of the 2020 Census P.L. 94-171 Redistricting Data statutorily
+  required by one year from Census Day. The program ensures continued dialogue with
+  the...
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: 'Data Dictionary for 2020 Decennial Census Data tables.  '
@@ -133,6 +116,10 @@ resources:
   format: CSV
   name: Demographic Profile, Block-level
   url: https://catalog.dvrpc.org/dataset/4a64c0d9-871e-4a6e-ac25-a125600097b4/resource/aab05c04-d4c6-4c6c-9860-81132c28fc49/download/block.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/decennial-census-data-2020
 schema: philadelphia
 source: United States Census Bureau
 tags: []

@@ -17,15 +17,9 @@ notes: "Bridges are inspected every two years at minimum; bridges in poor condit
   \ The Federal Highway Administration annually collects data on bridges more than\
   \ 20 feet long from each state’s department of transportation, including the Pennsylvania\
   \ Department of Transportation and New Jersey Department of Transportation, and\
-  \ stores it in their National Bridge Inventory. \r\n\r\nThis analysis considers\
+  \ stores it in their National Bridge Inventory. \r\n\n\r\n\nThis analysis considers\
   \ a bridge's deck, super, and substructure ratings, or the culvert rating for a\
-  \ culvert. A score between 0 and 9 is given for each component. Bridges with scores\
-  \ between 7 to 9 for all three components are rated \"good,\" those with any component\
-  \ scores of 4 or lower are rated \"poor.\" A bridge that doesn't fall into a good\
-  \ or poor rating is considered “fair”.\r\n\r\nMost bridges are on state roads and\
-  \ are maintained by the state’s department of transportation. Some bridges are on\
-  \ local roads and are maintained by local governments. The \"Other\" category covers\
-  \ bridges maintained by turnpike and toll authorities."
+  \ culvert. A score between 0 and 9 is given for each component...."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -52,6 +46,10 @@ resources:
   format: CSV
   name: Bridge Condition Type by Owner and NHS Types by Region
   url: https://catalog.dvrpc.org/dataset/4ecc253c-d0f5-425c-bb46-5869b701e6ce/resource/d76301ad-f9a4-4185-8d7d-169dba4fb8f7/download/bridge_conditions.condition_type_by_owner_and_nhs_types_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/bridge-conditions
 schema: philadelphia
 source: Federal Highway Administration (FHWA)
 tags: []

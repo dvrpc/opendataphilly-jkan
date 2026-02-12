@@ -9,14 +9,14 @@ maintainer_email: bcarney@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: null
-notes: 'As part of the Regional Housing Initiative (RHI), the team conducted a submarket
+notes: As part of the Regional Housing Initiative (RHI), the team conducted a submarket
   analysis. This analysis identifies census tracts with similar housing characteristics
   (density, price, market conditions) and groups them accordingly. This submarket
-  analysis uses a Latent Profile Analysis (LPA) to group the region''s 1,407 eligible
+  analysis uses a Latent Profile Analysis (LPA) to group the region's 1,407 eligible
   census tracts (tracts with no households or population were removed) into one of
   eight submarkets. The team reviewed the existing conditions of these submarkets
   to identify their housing challenges and appropriate policies and strategies for
-  each submarket. '
+  each submarket.
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: This submarket data represents the median values for various indicators
@@ -38,6 +38,10 @@ resources:
   format: CSV
   name: County Submarket Distribution
   url: https://catalog.dvrpc.org/dataset/392f777e-a073-4b62-bf77-5a6aa0f4d52d/resource/f88e8831-7d04-4b41-9c1d-29645cac400c/download/county_submarket_distribution.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/regional-housing-submarkets
 schema: philadelphia
 source: '{"Delaware Valley Regional Planning Commission (DVRPC)","United States Census
   Bureau","The Warren Group"}'

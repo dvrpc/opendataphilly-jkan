@@ -24,12 +24,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/imagery/dvrpc_pa_sp_index/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/6b6e7d9ef0f5482bb58a16459576f770/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/6b6e7d9ef0f5482bb58a16459576f770/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/pennsylvania-state-plane-dvrpc-aerial-imagery-tile-index
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

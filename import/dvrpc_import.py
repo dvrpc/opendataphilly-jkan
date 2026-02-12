@@ -86,12 +86,20 @@ def fetch_all_datasets():
 
 
 def make_resource(r):
-    """Convert CKAN resource to JKAN resource, skipping internal network paths."""
+    """Convert CKAN resource to JKAN resource, skipping internal/redundant resources."""
     url = r.get("url", "")
+    name = (r.get("name") or "").lower()
     # Skip internal file paths (V:\..., \\server\...)
     if url.startswith("V:") or url.startswith("\\\\"):
         return None
     fmt = (r.get("format") or "").upper()
+    # Skip ESRI Feature Class (internal), Metadata XML, and GIS Catalog links
+    if "ESRI" in fmt or "FEATURE" in fmt:
+        return None
+    if "XML" in fmt:
+        return None
+    if "dvrpc-dvrpcgis.opendata.arcgis.com" in url:
+        return None
     # Normalize common format names
     if "GEOJSON" in fmt or "GEO+JSON" in fmt:
         fmt = "GeoJSON"
@@ -99,12 +107,8 @@ def make_resource(r):
         fmt = "API"
     elif fmt in ("SHP", "SHAPEFILE"):
         fmt = "SHP"
-    elif "XML" in fmt:
-        fmt = "XML"
     elif "HTML" in fmt or "TEXT/HTML" in fmt:
         fmt = "HTML"
-    elif "ESRI" in fmt or "FEATURE" in fmt:
-        return None  # skip ESRI Feature Class (internal)
     return {
         "name": r.get("name") or r.get("description") or fmt,
         "url": url,
@@ -126,16 +130,36 @@ def make_dataset(ds):
     seen = set()
     jkan_cats = [c for c in jkan_cats if not (c in seen or seen.add(c))]
 
-    # Map resources, filtering out internal ones
+    # Map resources, filtering out internal/redundant ones
     resources = []
     for r in ds.get("resources", []):
         mapped = make_resource(r)
         if mapped:
             resources.append(mapped)
 
+    # Add link to full catalog item
+    ckan_slug = ds.get("name", "")
+    catalog_url = f"https://catalog.dvrpc.org/dataset/{ckan_slug}"
+    resources.append({
+        "name": "Full Metadata on DVRPC Data Catalog",
+        "url": catalog_url,
+        "format": "HTML",
+        "description": "",
+    })
+
     # Map posting frequency
     freq = ds.get("posting_frequency") or "not_planned"
     modified = FREQUENCY_MAP.get(freq)
+
+    # Truncate notes to 700 chars, breaking at last word boundary
+    raw_notes = (ds.get("notes") or "").strip()
+    if len(raw_notes) > 700:
+        truncated = raw_notes[:700].rsplit(" ", 1)[0]
+        notes = truncated + "..."
+    else:
+        notes = raw_notes
+    # Normalize newlines for markdown paragraph breaks
+    notes = re.sub(r"\n+", "\n\n", notes)
 
     return {
         "area_of_interest": "Delaware Valley Region",
@@ -147,7 +171,7 @@ def make_dataset(ds):
         "maintainer_link": "https://www.dvrpc.org",
         "maintainer_phone": None,
         "modified": modified,
-        "notes": ds.get("notes") or "",
+        "notes": notes,
         "organization": ORG_TITLE,
         "resources": resources,
         "schema": "philadelphia",

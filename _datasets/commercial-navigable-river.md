@@ -26,12 +26,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/river/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/ed4a9801c8da4e4bb951a75a0d34c26a/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/ed4a9801c8da4e4bb951a75a0d34c26a/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/commercial-navigable-river
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC), National Oceanic and
   Atmospheric Administration (NOAA)

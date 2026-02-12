@@ -10,7 +10,7 @@ maintainer_email: mruane@dvrpc.org
 maintainer_link: https://www.dvrpc.org
 maintainer_phone: null
 modified: R/P1Y
-notes: 'Building Permit counts by MCD annually, as available in DVRPC''s Data Navigator. '
+notes: Building Permit counts by MCD annually, as available in DVRPC's Data Navigator.
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: Building Permit Counts by year by MCD for the DVRPC region for years
@@ -18,6 +18,10 @@ resources:
   format: CSV
   name: Building Permit Counts 1980-2020
   url: https://catalog.dvrpc.org/dataset/721c15bc-9cd0-4f86-9a49-cfcdb308169a/resource/3d4302c4-470a-4512-a537-554dbaab5271/download/bldg_perm_80_20.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/building-permits
 schema: philadelphia
 source: United States Census Bureau
 tags: []

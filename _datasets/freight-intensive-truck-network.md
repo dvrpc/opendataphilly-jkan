@@ -17,10 +17,13 @@ notes: 'This dataset documents DVRPC’s analysis of freight truck movements and
   as a planning tool to guide outreach, stakeholder discussions, and decision-making
   related to freight mo
 
+
   bility, regional collaboration, and freight education. The network was finalized
   in 2025 and covers the entire 9-County DVRPC region.
 
+
   Methodology: 
+
 
   https://www.dvrpc.org/products/25152'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
@@ -35,12 +38,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/freight_intensive_truck_network/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/bcfb2dafbe2c46c3a89e6401941203b2/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/bcfb2dafbe2c46c3a89e6401941203b2/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/freight-intensive-truck-network
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

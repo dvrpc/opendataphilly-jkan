@@ -17,16 +17,7 @@ notes: 'Protected Open Space for the DVRPC Region as of 2020. DVRPC maintains an
   owned open space lands by purchasing easements or by acquiring land outright with
   a combination of public and private funds. This file is a compilation from the following
   sources and is not necessarily parcel-based: Bucks County Planning Commission; Burlington
-  County Department of Economic Development and Regional Planning; Camden County Division
-  of Open Space and Farmland Preservation; Camden County Improvement Authority; Chester
-  County Planning Commission; Delaware County Planning Department; Gloucester County
-  Planning Division; Mercer County Planning Division; Montgomery County Planning Commission;
-  Natural Lands Trust; New Jersey Conservation Foundation; New Jersey Department of
-  Environmental Protection; New Jersey State Agriculture Development Committee; Pennsylvania
-  Department of Conservation and Natural Resources; Philadelphia City Planning Commission;
-  Philadelphia Department of Parks and Recreation In the cases where land had multiple
-  owners, the following heirarchy was applied: 1. Preserved Farmland 2. Federal 3.
-  State 4. County 5. Municipal 6. Nonprofit'
+  County...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -39,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/planning/dvrpc_protectedopenspace/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/305ab38545d74b65966e6a97a9c706fa/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/305ab38545d74b65966e6a97a9c706fa/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/2020-protected-open-space
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC), City of Philadelphia,
   Bucks County, Montgomery County, Chester County, Delaware County, Mercer County,

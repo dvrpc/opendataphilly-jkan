@@ -12,26 +12,12 @@ modified: null
 notes: "The classification of land according to what activities take place on it or\
   \ how it is being used; for example, agricultural, industrial, residential, rural,\
   \ or commercial. Land use information and analysis is a fundamental tool in the\
-  \ planning process.\r\n\r\nDVRPC’s 2023 land use file is based on digital orthophotography\
+  \ planning process.\r\n\n\r\n\nDVRPC’s 2023 land use file is based on digital orthophotography\
   \ created from aerial surveillance completed in the spring of 2023. This dataset\
-  \ supports many of DVRPC's planning analysis goals.\r\n\r\nEvery five years, since\
-  \ 1990, the Delaware Valley Regional Planning Commission (DVRPC) has produced a\
-  \ GIS Land Use layer for its 9-county region.\r\n\r\nlu23cat: Land use main category\
-  \ two-digit code.\r\n\r\nlu23catn: Land use main category name.\r\n\r\nlu23cat\r\
-  \n\r\nlu23catn\r\n\r\n* 1 - Residential\r\n\r\n* 3 - Industrial\r\n\r\n* 4 - Transportation\r\
-  \n\r\n* 5 - Utility\r\n\r\n* 6 - Commercial\r\n\r\n* 7 - Institutional\r\n\r\n*\
-  \ 8 - Military\r\n\r\n* 9 - Recreation\r\n\r\n* 10 - Agriculture\r\n\r\n* 11 - Mining\r\
-  \n\r\n* 12 - Wooded\r\n\r\n* 13 - Water\r\n\r\n* 14 - Undeveloped\r\n\r\n\r\nlu23sub:\
-  \ Land use subcategory five-digit code.\r\n(refer to this data dictionary for code\
-  \ description)\r\n\r\nlu23subn: Land use subcategory name.\r\n\r\nlu23dev: Development\
-  \ status.\r\n\r\nmixeduse: Mixed-Use status (Y/N). Features belonging to one of\
-  \ the Mixed-Use subcategories (Industrial: Mixed-Use, Multifamily Residential: Mixed-Use,\
-  \ or Commercial: Mixed-Use).\r\n\r\nacres: Area of feature, in US acres.\r\n\r\n\
-  geoid: 10-digit geographic identifier. In all DVRPC counties other than Philadelphia,\
-  \ a GEOID is assigned by municipality. In Philadelphia, it is assigned by County\
-  \ Planning Area (CPA).\r\n\r\nstate_name, co_name, mun_name: State name, county\
-  \ name, municipal/CPA name. In Philadelphia, County Planning Area (CPA) names are\
-  \ used in place of municipal names. "
+  \ supports many of DVRPC's planning analysis goals.\r\n\n\r\n\nEvery five years,\
+  \ since 1990, the Delaware Valley Regional Planning Commission (DVRPC) has produced\
+  \ a GIS Land Use layer for its 9-county region.\r\n\n\r\n\nlu23cat: Land use main\
+  \ category two-digit code.\r\n\n\r\n\nlu23catn: Land use main category..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -70,6 +56,10 @@ resources:
   format: ZIP
   name: Mercer County Land Use 2023
   url: https://dvrpcgis.maps.arcgis.com/sharing/rest/content/items/905095238254496ca5ffdadba23fa5ab/data
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/land-use-2023-zip
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

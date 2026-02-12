@@ -15,28 +15,9 @@ notes: "The federal Clean Water Act was established to restore and maintain the 
   \ attain their designated uses. Designated uses include human uses and ecological\
   \ conditions: general aquatic life, trout, recreation, drinking water supply, industrial\
   \ water supply, agricultural water supply, shellfish harvesting, and fish consumption.\r\
-  \n\r\nAs mandated by the Clean Water Act, surface water quality in all states is\
-  \ monitored and assessed every two years. During this time, government-employed\
-  \ scientists take samples of water at various waterbody sites and test them to determine\
-  \ whether or not that waterbody has attained its designated use(s). The designated\
-  \ use of general aquatic life is the most indicative of overall surface water quality\
-  \ and is the most comprehensively monitored across the region. Therefore, aquatic\
-  \ life is used as the indicator of regional water quality.\r\n\r\nWater quality\
-  \ in Pennsylvania is assessed based on stream segments. Attainment (or lack of attainment)\
-  \ is determined by analyzing the health of aquatic macroinvertebrates (i.e. insect\
-  \ larvae, crayfish, clams, snails, worms) present in the stream. Pennsylvania's\
-  \ Department of Environmental Protection's (PADEP) assessment plan covers the entire\
-  \ state in 10-year increments. Interim evaluations are performed using targeted\
-  \ sampling in each of the state's major subwatersheds every two years. New Jersey\
-  \ Department of Environmental Protection (NJDEP), on the other hand, assigns attainment\
-  \ or lack of attainment to entire subwatersheds (land area). Similar to PADEP, this\
-  \ determination is based on in-stream sampling of macroinvertebrates. New Jersey's\
-  \ most recent report for 2014 is based on data collected between 2008 and 2012.\r\
-  \n\r\nSince the two states do not report water quality data using the same criteria\
-  \ (stream miles in Pennsylvania versus acres of subwatershed in New Jersey), the\
-  \ percentage of non-attaining water(s) in each state is taken according to its preferred\
-  \ unit, and then the two percentages are averaged together to obtain a regional\
-  \ value."
+  \n\n\r\n\nAs mandated by the Clean Water Act, surface water quality in all states\
+  \ is monitored and assessed every two years. During this time, government-employed\
+  \ scientists take samples of water at various..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -47,6 +28,10 @@ resources:
   format: CSV
   name: Subregional Water Quality Conditions by Region
   url: https://catalog.dvrpc.org/dataset/373d46a4-28fb-42c6-b792-6ece4e6a21ff/resource/36b3da9c-493c-4496-ad11-b51331c1d4f8/download/water_quality.subregional_conditions_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/water-quality
 schema: philadelphia
 source: '{"New Jersey Department of Environmental Protection (NJDEP)","Pennsylvania
   Department of Environmental Protection (DEP)"}'

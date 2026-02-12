@@ -22,12 +22,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/demographics/tracttomcd_lookup/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/ce70aeeddc8449a3812440b53c6d4102/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/ce70aeeddc8449a3812440b53c6d4102/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/census-tract-to-mcd-lookup-2020
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC), United States Census
   Bureau

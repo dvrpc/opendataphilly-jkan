@@ -36,6 +36,10 @@ resources:
   format: CSV
   name: CTPP data by place of Employment 2010
   url: https://catalog.dvrpc.org/dataset/ba1d5ba9-bef5-41c9-8375-88a931458125/resource/32f4915c-b8ce-4ef5-8618-5498734e09ea/download/2010_ctpp_employment.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/ctpp-data-for-dvrpc-region
 schema: philadelphia
 source: United States Department of Transportation (USDOT)
 tags: []

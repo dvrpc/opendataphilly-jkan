@@ -11,6 +11,7 @@ maintainer_phone: null
 modified: null
 notes: 'Simple municipal name/GEOID lookup table.
 
+
   The table combines GEOID with census county names and municipal names.  Stored as
   view in the demographics schema.'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
@@ -25,12 +26,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/demographics/mcd_lookup/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/4b6689d59c53473f9dff6820ece49fd2/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/4b6689d59c53473f9dff6820ece49fd2/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/census-tract-to-municipality-lookup-table
 schema: philadelphia
 source: United States Census Bureau
 tags: []

@@ -12,13 +12,13 @@ maintainer_phone: null
 modified: null
 notes: "Land use totals for the Greater Philadelphia region, in five-years increments\
   \ from 1990 to 2015. Data is derived from the corresponding year's Land Use GIS\
-  \ dataset, created by DVRPC.\r\n\r\nPlease note that DVRPC has altered our data\
+  \ dataset, created by DVRPC.\r\n\n\r\n\nPlease note that DVRPC has altered our data\
   \ creation methodology over time, as technology, processes, and higher resolution\
   \ orthoimagery have become available. As such, you'll find that land use categories\
   \ in different tables do not always completely correlate to one another. For example,\
   \ in 2015, DVRPC created more detailed land use classifications, making comparisons\
   \ with previous datasets problematic. For more information, please visit  our publication\
-  \ [\"Land Use in the Delaware Valley, 2015 Enhanced Land Use Data\" (ADR 026).](https://www.dvrpc.org/Reports/ADR026.pdf) "
+  \ [\"Land Use in the Delaware Valley, 2015 Enhanced Land..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: Land use by MCD (municipality) by land use category count of acres
@@ -61,6 +61,10 @@ resources:
   format: CSV
   name: Land use by MCD 1990
   url: https://catalog.dvrpc.org/dataset/3ff7e4e0-1839-4d69-9932-65de85a537b5/resource/20a997ef-a275-4f9f-a7ba-667933f6f47b/download/90_land_use_acres.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/land-use-totals
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

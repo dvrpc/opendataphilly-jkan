@@ -27,12 +27,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/connectivityscore/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/da26a53b827e49d3a56b56e492efb1de/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/da26a53b827e49d3a56b56e492efb1de/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/dvrpc-connectivity-score
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

@@ -15,14 +15,10 @@ notes: "Every five years, DVRPC performs a regional energy use and heat-trapping
   \ and heat-trapping gases associated with the residential, commercial, transportation,\
   \ and other sectors of the region. The inventory does not include energy use or\
   \ heat-trapping gases associated with the production of imports to the region, other\
-  \ than electricity.\r\n\r\nHeat-trapping gases are generally reported in millions\
+  \ than electricity.\r\n\n\r\n\nHeat-trapping gases are generally reported in millions\
   \ of metric tons (MMT) of carbon dioxide equivalent (CO2e). This measure accounts\
   \ for other gases, such as methane and nitrous oxide, as well as hydrofluorocarbons\
-  \ and perfluorocarbons, which are emitted in smaller amounts—but are more powerful\
-  \ heat-trapping gases—than carbon dioxide (CO2).\r\n\r\nEnergy production source\
-  \ data is reported from the U.S. Environmental Protection Agency, Emissions & Generation\
-  \ Resource Integrated Database (eGRID). And weather trends data are from the National\
-  \ Oceanic & Atmospheric Administration's National Centers for Environmental Information."
+  \ and perfluorocarbons, which are emitted in smaller..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -45,6 +41,10 @@ resources:
   format: CSV
   name: Temperature, Precipitation, and Sea Level by Region
   url: https://catalog.dvrpc.org/dataset/02b39d4d-7c8a-4f25-8f72-5d9f848af5d2/resource/bb3d3d85-593f-444a-bd47-1aadadb7bd4c/download/heat_trapping_gases.temp_prcp_sl_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/heat-trapping-gases
 schema: philadelphia
 source: '{"Delaware Valley Regional Planning Commission (DVRPC)","National Oceanic
   and Atmospheric Administration (NOAA)","New Jersey Department of Transportation

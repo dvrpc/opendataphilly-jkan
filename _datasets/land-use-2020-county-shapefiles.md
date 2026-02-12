@@ -12,25 +12,12 @@ modified: null
 notes: "The classification of land according to what activities take place on it or\
   \ how it is being used; for example, agricultural, industrial, residential, rural,\
   \ or commercial. Land use information and analysis is a fundamental tool in the\
-  \ planning process.\r\n\r\nDVRPC’s 2020 land use file is based on digital orthophotography\
+  \ planning process.\r\n\n\r\n\nDVRPC’s 2020 land use file is based on digital orthophotography\
   \ created from aerial surveillance completed in the spring of 2020. This dataset\
-  \ supports many of DVRPC's planning analysis goals.\r\n\r\nEvery five years, since\
-  \ 1990, the Delaware Valley Regional Planning Commission (DVRPC) has produced a\
-  \ GIS Land Use layer for its 9-county region.\r\n\r\nlu20cat: Land use main category\
-  \ two-digit code.\r\n\r\nlu20catn: Land use main category name.\r\n\r\nlu20cat\r\
-  \n\r\nlu20catn\r\n\r\n1 - Residential\r\n\r\n3 - Industrial\r\n\r\n4 - Transportation\r\
-  \n\r\n5 - Utility\r\n\r\n6 - Commercial\r\n\r\n7 - Institutional\r\n\r\n8 - Military\r\
-  \n\r\n9 - Recreation\r\n\r\n10 - Agriculture\r\n\r\n11 - Mining\r\n\r\n12 - Wooded\r\
-  \n\r\n13 - Water\r\n\r\n14 - Undeveloped\r\n\r\nlu20sub: Land use subcategory five-digit\
-  \ code. (refer to this data dictionary for code description)\r\n\r\nlu20subn: Land\
-  \ use subcategory name.\r\n\r\nlu20dev: Development status.\r\n\r\nmixeduse: Mixed-Use\
-  \ status (Y/N). Features belonging to one of the Mixed-Use subcategories (Industrial:\
-  \ Mixed-Use, Multifamily Residential: Mixed-Use, or Commercial: Mixed-Use).\r\n\r\
-  \nacres: Area of feature, in US acres.\r\n\r\ngeoid: 10-digit geographic identifier.\
-  \ In all DVRPC counties other than Philadelphia, a GEOID is assigned by municipality.\
-  \ In Philadelphia, it is assigned by County Planning Area (CPA).\r\n\r\nstate_name,\
-  \ co_name, mun_name: State name, county name, municipal/CPA name. In Philadelphia,\
-  \ County Planning Area (CPA) names are used in place of municipal names."
+  \ supports many of DVRPC's planning analysis goals.\r\n\n\r\n\nEvery five years,\
+  \ since 1990, the Delaware Valley Regional Planning Commission (DVRPC) has produced\
+  \ a GIS Land Use layer for its 9-county region.\r\n\n\r\n\nlu20cat: Land use main\
+  \ category two-digit code.\r\n\n\r\n\nlu20catn: Land use main category..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -69,6 +56,10 @@ resources:
   format: ZIP
   name: Burlington County Land Use 2020
   url: https://dvrpcgis.maps.arcgis.com/sharing/rest/content/items/feaa15052b2a458da8fc85487c0c5047/data
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/land-use-2020-zip
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

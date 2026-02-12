@@ -18,17 +18,12 @@ notes: 'Major Regional Projects are large-scale projects that will have a signif
   for their funding, and they may be explicitly listed in future iterations of the
   TIP.
 
+
   Updated 7/2025
 
+
   All Connections 2050 Long-Range Plan elements are available online at www.dvrpc.org/plan.
-  The Plan has two primary documents:
-
-  (1) The Connections 2050 Policy Manual (www.dvrpc.org/Products/21027) identifies
-  the vision, goals, strategies, and a summary of the financial plan.
-
-  (2) The Connections 2050 Process and Analysis Manual (www.dvrpc.org/Products/21028)
-  provides a more detailed look at the Plan’s outreach, background information, analysis,
-  and financial plan.'
+  The...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
@@ -41,12 +36,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/planning/uc2050_mrp_points/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/173f3e8365f140bdbc2fd747a919565d/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/173f3e8365f140bdbc2fd747a919565d/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/update-connections-2050-long-range-plan-major-regional-projects-points
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

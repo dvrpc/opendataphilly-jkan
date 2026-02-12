@@ -30,12 +30,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/transportation/bicyclecounts/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/39403082f1bd4ababb7988dada433a0f/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/39403082f1bd4ababb7988dada433a0f/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/bicycle-count-locations
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

@@ -29,12 +29,8 @@ resources:
   url: https://arcgis.dvrpc.org/portal/rest/services/freight/highways/FeatureServer/0/query?where=1=1&outsr=4326&outfields=*&f=geojson
 - description: ''
   format: HTML
-  name: DVRPC GIS Catalog
-  url: https://dvrpc-dvrpcgis.opendata.arcgis.com/datasets/43e4321ed3284b5584995e6b3f496e83/explore
-- description: ''
-  format: XML
-  name: Metadata XML
-  url: https://arcgis.dvrpc.org/dvrpc/sharing/rest/content/items/43e4321ed3284b5584995e6b3f496e83/info/metadata/metadata.xml?format=default
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/freight-highway-network
 schema: philadelphia
 source: Delaware Valley Regional Planning Commission (DVRPC)
 tags: []

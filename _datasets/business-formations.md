@@ -24,6 +24,10 @@ resources:
   format: CSV
   name: Business Formations by Region
   url: https://catalog.dvrpc.org/dataset/d50fea59-23d6-46e6-bf2f-f324f4d64d8d/resource/e7514d30-dd71-46b3-92fd-b11a16e0b71e/download/business_formations.business_formations_by_region.csv
+- description: ''
+  format: HTML
+  name: Full Metadata on DVRPC Data Catalog
+  url: https://catalog.dvrpc.org/dataset/business-formations
 schema: philadelphia
 source: United States Census Bureau
 tags: []
