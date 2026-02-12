@@ -13,3 +13,27 @@
 - Run `mv working_files/_datasets/* ../_datasets` to move generated datasets to where JKAN expects them. This may overwrite the contents of `_datasets`.
 - Run `mv working_files/_organizations/* ../_organizations` to move generated organizations to where JKAN expects them. This may overwrite the contents of `_organizations`.
 - Run `mv working_files/img/organizations/* ../img/organizations` to move downloaded organization logos to where JKAN expects them. This may overwrite the contents of `img/organizations`.
+
+## How to sync DVRPC datasets from catalog.dvrpc.org
+
+The `dvrpc_import.py` script syncs datasets from [DVRPC's CKAN catalog](https://catalog.dvrpc.org) directly into `_datasets/`. Run it repeatedly to keep things in sync. New datasets get added, changed datasets get updated, and removed datasets get cleaned up. It only manages files where `organization` matches DVRPC, so other datasets are never affected.
+
+### Setup
+
+```sh
+cd import
+python3 -m venv venv
+venv/bin/pip install -r requirements.txt
+```
+
+### Usage
+
+```sh
+# Preview what would change (no files written)
+import/venv/bin/python import/dvrpc_import.py
+
+# Apply changes
+import/venv/bin/python import/dvrpc_import.py --write
+```
+
+DVRPC CKAN categories are mapped to JKAN categories in `CATEGORY_MAP` at the top of the script. Edit this dict to adjust mappings.
