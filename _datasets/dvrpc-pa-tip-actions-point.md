@@ -1,13 +1,13 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Transportation
 - Planning / Zoning
-created: '2026-01-06T20:34:14.070951'
+created: '2026-03-16T12:57:44.087873'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-pa-tip-actions-point
 maintainer_phone: null
 modified: null
 notes: Monthly TIP Action updates in the DVRPC region

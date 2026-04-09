@@ -1,12 +1,12 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Planning / Zoning
 created: '2022-06-14T11:16:11.552539'
 license: DVRPC Data License
 maintainer: Brian Carney
 maintainer_email: bcarney@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-data-sources
 maintainer_phone: null
 modified: null
 notes: This is a list of names of authors/creators/owners from which DVRPC obtains

@@ -1,12 +1,12 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Planning / Zoning
-created: '2026-01-06T20:29:33.452717'
+created: '2026-03-16T12:53:35.450307'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-airport-footprints
 maintainer_phone: null
 modified: null
 notes: "This layer represents footprints of public airports and selected heliports\

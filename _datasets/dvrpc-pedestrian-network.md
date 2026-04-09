@@ -1,13 +1,12 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Transportation
-- Planning / Zoning
-created: '2026-01-06T20:30:51.801671'
+created: '2026-03-16T12:54:00.517328'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-pedestrian-network
 maintainer_phone: null
 modified: null
 notes: "This polyline feature class contains detailed digital representations of pedestrian\

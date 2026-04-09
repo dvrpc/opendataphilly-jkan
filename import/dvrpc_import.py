@@ -31,20 +31,20 @@ DATASETS_DIR = REPO_ROOT / "_datasets"
 # Elections / Politics, Environment, Food, Health / Human Services, Parks / Recreation,
 # Planning / Zoning, Public Safety, Real Estate / Land Records, Transportation
 CATEGORY_MAP = {
-    "Bicycle & Pedestrian": ["Transportation", "Planning / Zoning"],
+    "Bicycle & Pedestrian": ["Transportation"],
     "Boundaries": ["Planning / Zoning"],
-    "Demographics & Housing": ["Planning / Zoning"],
-    "Economy": ["Economy", "Planning / Zoning"],
+    "Demographics & Housing": ["Real Estate / Land Records", "Planning / Zoning"],
+    "Economy": ["Economy"],
     "Environment": ["Environment"],
     "Equity & Diversity": ["Planning / Zoning"],
-    "Freight & Aviation": ["Transportation", "Planning / Zoning"],
-    "Imagery": ["Planning / Zoning"],
+    "Freight & Aviation": ["Transportation"],
+    "Imagery": ["Environment", "Planning / Zoning", "Real Estate / Land Records"],
     "Long-Range Plan": ["Planning / Zoning"],
     "Planning": ["Planning / Zoning"],
-    "Roadways": ["Transportation", "Planning / Zoning"],
-    "Safety & Health": ["Public Safety", "Planning / Zoning"],
+    "Roadways": ["Transportation"],
+    "Safety & Health": ["Public Safety"],
     "TIP": ["Transportation", "Planning / Zoning"],
-    "Transit": ["Transportation","Planning / Zoning"],
+    "Transit": ["Transportation"],
 }
 
 # Posting frequency to JKAN modified field (ISO 8601 repeating interval)
@@ -58,11 +58,30 @@ FREQUENCY_MAP = {
 }
 
 
+def parse_source(value):
+    """Parse PostgreSQL array-style source strings like {"Org A","Org B"} into a plain string."""
+    if not value:
+        return None
+    value = value.strip()
+    if value.startswith("{") and value.endswith("}"):
+        inner = value[1:-1]
+        parts = [p.strip().strip('"') for p in re.split(r'","', inner)]
+        return ", ".join(p for p in parts if p)
+    return value
+
+
 def slugify(value):
     value = str(value)
     value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
     value = re.sub(r"[^\w\s-]", "", value.lower())
     return re.sub(r"[-\s]+", "-", value).strip("-_")
+
+
+def dvrpc_slug(title):
+    slug = slugify(title)
+    if not slug.startswith("dvrpc-"):
+        slug = "dvrpc-" + slug
+    return slug
 
 
 def fetch_all_datasets():
@@ -162,20 +181,20 @@ def make_dataset(ds):
     notes = re.sub(r"\n+", "\n\n", notes)
 
     return {
-        "area_of_interest": "Delaware Valley Region",
+        "area_of_interest": "Greater Philadelphia region",
         "category": jkan_cats or None,
         "created": ds.get("metadata_created"),
         "license": ds.get("license_title"),
         "maintainer": ds.get("staff_contact") or ORG_TITLE,
         "maintainer_email": ds.get("staff_contact_email") or "data@dvrpc.org",
-        "maintainer_link": "https://www.dvrpc.org",
+        "maintainer_link": catalog_url,
         "maintainer_phone": None,
         "modified": modified,
         "notes": notes,
         "organization": ORG_TITLE,
         "resources": resources,
         "schema": "philadelphia",
-        "source": ds.get("source") or "",
+        "source": parse_source(ds.get("source")) or ORG_TITLE,
         "tags": [t.get("display_name") for t in ds.get("tags", [])],
         "time_period": None,
         "title": ds["title"],
@@ -218,7 +237,7 @@ def find_dvrpc_datasets():
 
 def write_dataset(frontmatter, dry_run=False):
     """Write a JKAN dataset markdown file. Returns the filename."""
-    filename = slugify(frontmatter["title"]) + ".md"
+    filename = dvrpc_slug(frontmatter["title"]) + ".md"
     filepath = DATASETS_DIR / filename
     if dry_run:
         return filename
@@ -267,7 +286,7 @@ def main():
             skip_count += 1
             continue
 
-        slug = slugify(frontmatter["title"])
+        slug = dvrpc_slug(frontmatter["title"])
         current_slugs.add(slug)
 
         if slug in existing_dvrpc:

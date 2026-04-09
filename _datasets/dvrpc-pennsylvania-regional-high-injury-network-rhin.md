@@ -1,26 +1,23 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Public Safety
-- Planning / Zoning
-created: '2026-01-06T20:29:10.197119'
-license: null
+created: '2026-03-16T12:53:12.235327'
+license: DVRPC Data License
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-pennsylvania-regional-high-injury-network-rhin
 maintainer_phone: null
 modified: null
-notes: 'The Regional High Injury Network (RHIN) is the result of a data-driven process
-  designed to show where killed and severe injury (KSI) crashes occurred, and where
-  bicyclists and pedestrian crashes occurred, both using reportable crash data from
-  2017-2021 (NJ) and 2018-2022 (PA). The RHIN has two layers: the red layer includes
-  segments where 2 or more KSI crashes took place within a half mile, and the blue
-  layer includes segments where 2 or more bicyclist and/or pedestrian crashes of any
-  injury severity occurred, also within a half mile.
-
-
-  The RHIN does not include previously developed high injury networks (e.g.: Philadelphia,
-  Trenton) but the Regional Vision Zero effort recognizes those...'
+notes: "The Regional High Injury Network (RHIN) feature class represents roadway segments\
+  \ identified through a data-driven analysis of reportable crash data from 2017–2021\
+  \ (New Jersey) and 2018–2022 (Pennsylvania). The dataset identifies locations with\
+  \ concentrations of crashes involving killed or severe injuries (KSI), as well as\
+  \ crashes involving bicyclists and pedestrians.\r\n\n\r\n\nEach segment is classified\
+  \ into one of two RHIN types based on crash characteristics within a 0.5-mile distance:\r\
+  \n\n\r\n\nKSI RHIN: Segments where two or more crashes involving a fatality or suspected\
+  \ serious injury occurred.  \r\n\n\r\n\nBicycle/Pedestrian RHIN: Segments where\
+  \ two or more crashes involving bicyclists and/or pedestrians..."
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''

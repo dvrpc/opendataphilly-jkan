@@ -1,12 +1,14 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
+- Environment
 - Planning / Zoning
-created: '2026-01-06T20:34:23.249468'
+- Real Estate / Land Records
+created: '2026-03-16T12:58:20.289129'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-aerial-imagery-1959-tile-index
 maintainer_phone: null
 modified: null
 notes: This index represents the coverage of the scans of DVRPC's non-orthorectified,

@@ -1,12 +1,13 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
+- Real Estate / Land Records
 - Planning / Zoning
-created: '2026-01-06T20:28:56.486137'
+created: '2026-03-16T12:52:57.744024'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-2050-population-employment-forecasts-zonal-data-taz-boundaries-version-1
 maintainer_phone: null
 modified: null
 notes: 'As a part of DVRPC’s long-range planning activities, the Commission is required

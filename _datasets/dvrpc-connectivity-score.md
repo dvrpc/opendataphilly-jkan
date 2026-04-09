@@ -1,13 +1,12 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Transportation
-- Planning / Zoning
-created: '2026-01-06T20:32:12.459930'
+created: '2026-03-16T12:56:16.474108'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-connectivity-score
 maintainer_phone: null
 modified: null
 notes: 'DVRPC Connectivity Score by TAZ (2005). Data set was originally created for

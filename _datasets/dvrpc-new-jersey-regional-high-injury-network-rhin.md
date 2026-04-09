@@ -1,13 +1,12 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Public Safety
-- Planning / Zoning
-created: '2026-01-06T20:29:37.932881'
+created: '2026-03-16T12:53:38.023036'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-new-jersey-regional-high-injury-network-rhin
 maintainer_phone: null
 modified: null
 notes: 'The Regional High Injury Network (RHIN) is the result of a data-driven process

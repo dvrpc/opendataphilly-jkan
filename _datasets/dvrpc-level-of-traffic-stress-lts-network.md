@@ -1,24 +1,32 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Transportation
-- Planning / Zoning
-created: '2026-01-06T20:31:01.285145'
+created: '2026-03-16T12:53:33.214512'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-level-of-traffic-stress-lts-network
 maintainer_phone: null
 modified: null
-notes: Level of Traffic Stress (LTS) is a road classification technique based on the
-  comfort of bicyclists in the traffic stream. One commonly used LTS framework ranges
-  from LTS 1 to LTS 4, classifying road segments that would be comfortable for any
-  bicyclist to segments that only the fearless would brave on a bicycle, respectively.
-  Over the past several years, a variety of papers have been written about different
-  methods for assigning LTS values to road segments and how these LTS values have
-  been used to inform planning and infrastructure decisions through connectivity analysis.
-  Since demand modeling for bicycling is absent from many regional travel demand models
-  (including DVRPC’s), a measure of...
+notes: 'LTS is a road classification scheme based on the estimated comfort of bicyclists
+  in the traffic stream.
+
+
+  The table below summarizes LTS in terms of the cyclist type that would be comfortable
+  on certain levels and the characteristics of those levels. Generally, the higher
+  the LTS, the more dangerous or the greater the perceived danger, and the more confident
+  the cyclist needs to feel on their bike to consider riding on that type of road.
+
+
+  LTS 1:  Most People  Lowest stress, comfortable for most ages and abilities
+
+
+  LTS 2:  Interested, but Concerned  Suitable for most adults; presents little traffic
+  stress
+
+
+  LTS 3:  Enthused and Confident  Moderate traffic stress; comfortable for those already...'
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''

@@ -1,13 +1,13 @@
 ---
-area_of_interest: Delaware Valley Region
+area_of_interest: Greater Philadelphia region
 category:
 - Transportation
 - Planning / Zoning
-created: '2026-01-06T20:27:59.233656'
+created: '2026-03-16T12:51:55.377582'
 license: null
 maintainer: DVRPC GIS
 maintainer_email: gis@dvrpc.org
-maintainer_link: https://www.dvrpc.org
+maintainer_link: https://catalog.dvrpc.org/dataset/dvrpc-fy2025-tip-for-pa-fy25-28-points
 maintainer_phone: null
 modified: null
 notes: "The \n\nTransportation Improvement Program (TIP)\n\n is the regionally agreed-upon\
